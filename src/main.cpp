@@ -163,7 +163,7 @@ void pollSerial() {
 
 void splash() {
   lcd::fillScreen(COL_BG);
-  gfx::drawText(fontBody, 6, HOME_TITLE_Y, "单词机", COL_ACCENT, COL_BG);
+  gfx::drawText(fontBody, 6, HOME_TITLE_Y, "WORD CARD", COL_ACCENT, COL_BG);
   lcd::drawHLine(4, HOME_RULE_Y, SCREEN_W - 8, COL_RULE);
   gfx::drawWrapped(fontBody, 8, 50, SCREEN_W - 16, 20, 2, "Loading...", COL_PHON,
                    COL_BG);

@@ -91,7 +91,7 @@ class Canvas:
 
 def render_home(data, table, count: int):
     c = Canvas()
-    c.text(data, table, 6, 1, "单词机", COL_ACCENT)
+    c.text(data, table, 6, 1, "WORD CARD", COL_ACCENT)
     c.hline(22)
     for i, title in enumerate(["单词表", "随机抽查"]):
         y = 25 + i * 20

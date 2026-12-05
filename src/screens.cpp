@@ -61,7 +61,7 @@ void drawRow(int y, const char* title, bool selected) {
 
 void renderHome() {
   lcd::fillScreen(COL_BG);
-  gfx::drawText(fontBody, 6, HOME_TITLE_Y, "单词机", COL_ACCENT, COL_BG);
+  gfx::drawText(fontBody, 6, HOME_TITLE_Y, "WORD CARD", COL_ACCENT, COL_BG);
   lcd::drawHLine(4, HOME_RULE_Y, SCREEN_W - 8, COL_RULE);
   for (int i = 0; i < kItemCount; ++i) {
     drawRow(HOME_ITEM_Y + i * HOME_ITEM_H, kItems[i].title, i == s_cursor);
